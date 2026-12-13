@@ -14,14 +14,8 @@
 
 > 💡 **Note:** Watch the complete presentation walkthrough covering Power Query ETL & recruitment funnel ranking (`Stage Order`), custom `NoText` light SaaS backgrounds, collapsible Slicer Panel 2.0, interactive `Metric Switcher`, custom `Tooltip Hub`, Mobile Layout view, conditional `Risk Status` formatting, and all 5 analytical hubs.
 
-* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/file/d/YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE/view?usp=sharing)**  
-  *(Replace `YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE` with your uploaded Google Drive shareable link — set sharing permission to **Anyone with the link → Viewer**)*
+* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/file/d/1EcOW0G2_tx-_C9evn0PMzV_d4VfZvHL4/view?usp=sharingg)**  
 * 📂 **Google Drive Dataset Link:** **[📁 Click Here to Access HR Dataset on Google Drive](https://drive.google.com/drive/folders/1YXxFn9WuWOg74W99ARhTCu9__lc4KR-W?usp=drive_link)**
-* 📁 **Local Presentation Video:** [`HR_Dashboard_Presentation_Edited.mp4`](HR_Dashboard_Presentation_Edited.mp4) *(Edited & studio-mastered full walkthrough in this repository — `22.81 MB`)*
-* **Format & Quality:** MP4 (`1920×1016` clean no-taskbar workspace · `60 FPS` · `H.264` + `AAC 48 kHz`)
-* **Duration:** **5 Minutes 25 Seconds (`324.70s`)** *(Edited across 65 active segments at 1.0x natural pacing — dead air, OBS & File Explorer cleanly removed)*
-* **Audio & Voice Clarity:** Studio-mastered voice narration normalized to **-13.4 LUFS** (`EBU R128`, `LRA 2.9 LU`) with noise gate and vocal presence EQ.
-
 ---
 
 ## 📌 Executive Summary
